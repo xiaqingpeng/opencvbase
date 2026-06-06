@@ -1,15 +1,15 @@
 #include "ExampleManager.h"
-#include "Chapter1.h"
-#include "Chapter2.h"
-#include "Chapter3.h"
-#include "Chapter4.h"
-#include "Chapter5.h"
-#include "Chapter6.h"
-#include "Chapter7.h"
-#include "Chapter8.h"
-#include "Project1.h"
-#include "Project2.h"
-#include "Project3.h"
+#include "ImageReading.h"
+#include "BasicOperations.h"
+#include "ResizeCrop.h"
+#include "DrawingShapes.h"
+#include "PerspectiveTransform.h"
+#include "ColorDetection.h"
+#include "ContourDetection.h"
+#include "FaceDetection.h"
+#include "VirtualPainter.h"
+#include "DocumentScanner.h"
+#include "LicensePlateDetector.h"
 #include <iostream>
 
 using namespace std;
@@ -17,17 +17,17 @@ using namespace std;
 namespace opencvdemo {
 
 ExampleManager::ExampleManager() {
-    examples_['1'] = make_unique<Chapter1>();
-    examples_['2'] = make_unique<Chapter2>();
-    examples_['3'] = make_unique<Chapter3>();
-    examples_['4'] = make_unique<Chapter4>();
-    examples_['5'] = make_unique<Chapter5>();
-    examples_['6'] = make_unique<Chapter6>();
-    examples_['7'] = make_unique<Chapter7>();
-    examples_['8'] = make_unique<Chapter8>();
-    examples_['9'] = make_unique<Project1>();
-    examples_['a'] = make_unique<Project2>();
-    examples_['b'] = make_unique<Project3>();
+    examples_['1'] = make_unique<ImageReading>();
+    examples_['2'] = make_unique<BasicOperations>();
+    examples_['3'] = make_unique<ResizeCrop>();
+    examples_['4'] = make_unique<DrawingShapes>();
+    examples_['5'] = make_unique<PerspectiveTransform>();
+    examples_['6'] = make_unique<ColorDetection>();
+    examples_['7'] = make_unique<ContourDetection>();
+    examples_['8'] = make_unique<FaceDetection>();
+    examples_['9'] = make_unique<VirtualPainter>();
+    examples_['a'] = make_unique<DocumentScanner>();
+    examples_['b'] = make_unique<LicensePlateDetector>();
 }
 
 ExampleManager::~ExampleManager() = default;

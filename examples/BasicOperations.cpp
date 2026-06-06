@@ -1,4 +1,4 @@
-#include "Chapter2.h"
+#include "BasicOperations.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 #include <vector>
@@ -20,7 +20,7 @@ static Mat loadImage(const string& filename) {
     return img;
 }
 
-void Chapter2::run() {
+void BasicOperations::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
     Mat img = loadImage("../test.jpg");

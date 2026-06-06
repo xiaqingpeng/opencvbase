@@ -1,4 +1,4 @@
-#include "Chapter1.h"
+#include "ImageReading.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 #include <vector>
@@ -10,7 +10,7 @@ using namespace std;
 
 namespace opencvdemo {
 
-void Chapter1::run() {
+void ImageReading::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
     char cwd[1024];

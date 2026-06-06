@@ -1,14 +1,14 @@
-#ifndef PROJECT1_H
-#define PROJECT1_H
+#ifndef VIRTUALPAINTER_H
+#define VIRTUALPAINTER_H
 
 #include "OpenCVExample.h"
 
 namespace opencvdemo {
 
-class Project1 : public OpenCVExample {
+class VirtualPainter : public OpenCVExample {
 public:
     void run() override;
-    std::string getName() const override { return "项目1 - 虚拟画师"; }
+    std::string getName() const override { return "虚拟画师"; }
     char getKey() const override { return '9'; }
 };
 

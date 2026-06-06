@@ -1,4 +1,4 @@
-#include "Project2.h"
+#include "DocumentScanner.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 #include <string>
@@ -20,7 +20,7 @@ static Mat loadImage(const string& filename) {
     return img;
 }
 
-void Project2::run() {
+void DocumentScanner::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
     Mat img = loadImage("../document.jpg");

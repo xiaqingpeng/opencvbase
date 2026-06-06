@@ -11,19 +11,18 @@ add_executable(opencvbase
     main.cpp 
     Menu.cpp 
     OpenCVLearningApp.cpp
-    examples/OpenCVExample.h
     examples/OpenCVExample.cpp
-    examples/Chapter1.cpp
-    examples/Chapter2.cpp
-    examples/Chapter3.cpp
-    examples/Chapter4.cpp
-    examples/Chapter5.cpp
-    examples/Chapter6.cpp
-    examples/Chapter7.cpp
-    examples/Chapter8.cpp
-    examples/Project1.cpp
-    examples/Project2.cpp
-    examples/Project3.cpp
+    examples/ImageReading.cpp
+    examples/BasicOperations.cpp
+    examples/ResizeCrop.cpp
+    examples/DrawingShapes.cpp
+    examples/PerspectiveTransform.cpp
+    examples/ColorDetection.cpp
+    examples/ContourDetection.cpp
+    examples/FaceDetection.cpp
+    examples/VirtualPainter.cpp
+    examples/DocumentScanner.cpp
+    examples/LicensePlateDetector.cpp
     examples/ExampleManager.cpp
 )
 

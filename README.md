@@ -70,17 +70,17 @@ ninja
 └── examples/                                   # 示例目录
     ├── OpenCVExample.h                         # 示例基类
     ├── OpenCVExample.cpp                       # 基类实现
-    ├── Chapter1.h/cpp                          # 第1章 - 读取图像、视频和摄像头
-    ├── Chapter2.h/cpp                          # 第2章 - 基本功能
-    ├── Chapter3.h/cpp                          # 第3章 - 调整大小和裁剪
-    ├── Chapter4.h/cpp                          # 第4章 - 绘制形状和文字
-    ├── Chapter5.h/cpp                          # 第5章 - 透视变形
-    ├── Chapter6.h/cpp                          # 第6章 - 颜色检测
-    ├── Chapter7.h/cpp                          # 第7章 - 形状/轮廓检测
-    ├── Chapter8.h/cpp                          # 第8章 - 人脸检测
-    ├── Project1.h/cpp                          # 项目1 - 虚拟画师
-    ├── Project2.h/cpp                          # 项目2 - 文档扫描仪
-    ├── Project3.h/cpp                          # 项目3 - 车牌检测器
+    ├── ImageReading.h/cpp                      # 读取图像、视频和摄像头
+    ├── BasicOperations.h/cpp                   # 基本功能（灰度、模糊、边缘检测）
+    ├── ResizeCrop.h/cpp                        # 调整大小和裁剪
+    ├── DrawingShapes.h/cpp                     # 绘制形状和文字
+    ├── PerspectiveTransform.h/cpp              # 透视变形
+    ├── ColorDetection.h/cpp                    # 颜色检测
+    ├── ContourDetection.h/cpp                  # 形状/轮廓检测
+    ├── FaceDetection.h/cpp                     # 人脸检测
+    ├── VirtualPainter.h/cpp                    # 虚拟画师项目
+    ├── DocumentScanner.h/cpp                   # 文档扫描仪项目
+    ├── LicensePlateDetector.h/cpp              # 车牌检测器项目
     ├── ExampleManager.h                        # 示例管理器声明
     └── ExampleManager.cpp                      # 示例管理器实现
 ```

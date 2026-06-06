@@ -1,4 +1,4 @@
-#include "Chapter8.h"
+#include "FaceDetection.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 #include <string>
@@ -9,11 +9,11 @@ using namespace std;
 
 namespace opencvdemo {
 
-Chapter8::Chapter8() {
+FaceDetection::FaceDetection() {
     initDetector();
 }
 
-bool Chapter8::initDetector() {
+bool FaceDetection::initDetector() {
     vector<string> cascadePaths = {
         "/opt/homebrew/opt/opencv/share/opencv4/haarcascades/haarcascade_frontalface_default.xml",
         "/usr/local/share/opencv4/haarcascades/haarcascade_frontalface_default.xml",
@@ -41,7 +41,7 @@ static Mat loadImage(const string& filename) {
     return img;
 }
 
-void Chapter8::run() {
+void FaceDetection::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
     if (faceCascade.empty()) {

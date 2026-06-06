@@ -1,4 +1,4 @@
-#include "Project1.h"
+#include "VirtualPainter.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 #include <vector>
@@ -8,7 +8,7 @@ using namespace std;
 
 namespace opencvdemo {
 
-void Project1::run() {
+void VirtualPainter::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
     VideoCapture cap(0);

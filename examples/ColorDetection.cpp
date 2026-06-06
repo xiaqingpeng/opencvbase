@@ -1,4 +1,4 @@
-#include "Chapter5.h"
+#include "ColorDetection.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 #include <string>
@@ -19,29 +19,32 @@ static Mat loadImage(const string& filename) {
     return img;
 }
 
-void Chapter5::run() {
+void ColorDetection::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
-    Mat img = loadImage("../document.jpg");
+    Mat img = loadImage("../shapes.jpg");
     if (img.empty()) {
         img = loadImage("../test.jpg");
     }
     if (img.empty()) return;
     
-    float w = 400, h = 500;
-    Point2f src[4] = {Point2f(90, 20), Point2f(450, 20),
-                      Point2f(60, 480), Point2f(430, 480)};
-    Point2f dst[4] = {Point2f(0, 0), Point2f(w, 0),
-                      Point2f(0, h), Point2f(w, h)};
+    Mat imgHSV;
+    cvtColor(img, imgHSV, COLOR_BGR2HSV);
     
-    Mat matrix = getPerspectiveTransform(src, dst);
-    Mat imgOutput;
-    warpPerspective(img, imgOutput, matrix, Point(w, h));
+    Scalar lowerBlue = Scalar(90, 50, 50);
+    Scalar upperBlue = Scalar(130, 255, 255);
+    
+    Mat mask;
+    inRange(imgHSV, lowerBlue, upperBlue, mask);
+    
+    Mat imgResult;
+    bitwise_and(img, img, imgResult, mask);
     
     imshow("原图", img);
-    imshow("透视变形", imgOutput);
+    imshow("颜色掩码", mask);
+    imshow("检测结果", imgResult);
     
-    cout << "显示透视变形效果，按任意键退出..." << endl;
+    cout << "显示颜色检测效果，按任意键退出..." << endl;
     waitKey(0);
     destroyAllWindows();
 }

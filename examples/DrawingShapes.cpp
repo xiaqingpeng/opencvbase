@@ -1,4 +1,4 @@
-#include "Chapter4.h"
+#include "DrawingShapes.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 
@@ -7,7 +7,7 @@ using namespace std;
 
 namespace opencvdemo {
 
-void Chapter4::run() {
+void DrawingShapes::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
     Mat img = Mat::zeros(512, 512, CV_8UC3);

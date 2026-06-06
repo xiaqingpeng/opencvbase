@@ -1,4 +1,4 @@
-#include "Chapter3.h"
+#include "ResizeCrop.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 #include <string>
@@ -19,7 +19,7 @@ static Mat loadImage(const string& filename) {
     return img;
 }
 
-void Chapter3::run() {
+void ResizeCrop::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
     Mat img = loadImage("../test.jpg");

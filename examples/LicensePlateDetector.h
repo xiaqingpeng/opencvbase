@@ -1,16 +1,16 @@
-#ifndef PROJECT3_H
-#define PROJECT3_H
+#ifndef LICENSEPLATEDETECTOR_H
+#define LICENSEPLATEDETECTOR_H
 
 #include "OpenCVExample.h"
 #include <opencv2/objdetect.hpp>
 
 namespace opencvdemo {
 
-class Project3 : public OpenCVExample {
+class LicensePlateDetector : public OpenCVExample {
 public:
-    Project3();
+    LicensePlateDetector();
     void run() override;
-    std::string getName() const override { return "项目3 - 车牌检测器"; }
+    std::string getName() const override { return "车牌检测器"; }
     char getKey() const override { return 'b'; }
     
 private:

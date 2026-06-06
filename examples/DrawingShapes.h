@@ -1,14 +1,14 @@
-#ifndef CHAPTER4_H
-#define CHAPTER4_H
+#ifndef DRAWINGSHAPES_H
+#define DRAWINGSHAPES_H
 
 #include "OpenCVExample.h"
 
 namespace opencvdemo {
 
-class Chapter4 : public OpenCVExample {
+class DrawingShapes : public OpenCVExample {
 public:
     void run() override;
-    std::string getName() const override { return "第4章 - 绘制形状和文字"; }
+    std::string getName() const override { return "绘制形状和文字"; }
     char getKey() const override { return '4'; }
 };
 

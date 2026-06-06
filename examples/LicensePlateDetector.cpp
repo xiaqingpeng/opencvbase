@@ -1,4 +1,4 @@
-#include "Project3.h"
+#include "LicensePlateDetector.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 #include <string>
@@ -9,11 +9,11 @@ using namespace std;
 
 namespace opencvdemo {
 
-Project3::Project3() {
+LicensePlateDetector::LicensePlateDetector() {
     initDetector();
 }
 
-bool Project3::initDetector() {
+bool LicensePlateDetector::initDetector() {
     vector<string> cascadePaths = {
         "/opt/homebrew/opt/opencv/share/opencv4/haarcascades/haarcascade_russian_plate_number.xml",
         "/usr/local/share/opencv4/haarcascades/haarcascade_russian_plate_number.xml",
@@ -41,7 +41,7 @@ static Mat loadImage(const string& filename) {
     return img;
 }
 
-void Project3::run() {
+void LicensePlateDetector::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
     if (plateCascade.empty()) {

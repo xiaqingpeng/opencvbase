@@ -1,4 +1,4 @@
-#include "Chapter7.h"
+#include "ContourDetection.h"
 #include <opencv2/opencv.hpp>
 #include <iostream>
 #include <string>
@@ -20,7 +20,7 @@ static Mat loadImage(const string& filename) {
     return img;
 }
 
-void Chapter7::run() {
+void ContourDetection::run() {
     cout << "\n=== " << getName() << " ===" << endl;
     
     Mat img = loadImage("../shapes.jpg");
