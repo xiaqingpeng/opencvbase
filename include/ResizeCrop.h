@@ -1,5 +1,5 @@
-#ifndef RESIZECROP_H
-#define RESIZECROP_H
+#ifndef RESIZE_CROP_H
+#define RESIZE_CROP_H
 
 #include "OpenCVExample.h"
 

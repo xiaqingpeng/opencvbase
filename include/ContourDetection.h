@@ -1,5 +1,5 @@
-#ifndef CONTOURDETECTION_H
-#define CONTOURDETECTION_H
+#ifndef CONTOUR_DETECTION_H
+#define CONTOUR_DETECTION_H
 
 #include "OpenCVExample.h"
 

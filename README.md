@@ -58,38 +58,48 @@ ninja
 ├── CMakeLists.txt                              # CMake 构建配置
 ├── README.md                                   # 项目说明
 ├── main.cpp                                    # 程序入口
-├── Menu.h                                      # 菜单类声明
-├── Menu.cpp                                    # 菜单类实现
-├── OpenCVLearningApp.h                         # 应用类声明
-├── OpenCVLearningApp.cpp                       # 应用类实现
 ├── test.jpg                                    # 测试图像
 ├── shapes.jpg                                  # 形状检测测试图像
 ├── document.jpg                                # 文档扫描测试图像
 ├── car.jpg                                     # 车牌检测测试图像
 ├── test.mp4                                    # 测试视频
-└── examples/                                   # 示例目录
-    ├── OpenCVExample.h                         # 示例基类
-    ├── OpenCVExample.cpp                       # 基类实现
-    ├── ImageReading.h/cpp                      # 读取图像、视频和摄像头
-    ├── BasicOperations.h/cpp                   # 基本功能（灰度、模糊、边缘检测）
-    ├── ResizeCrop.h/cpp                        # 调整大小和裁剪
-    ├── DrawingShapes.h/cpp                     # 绘制形状和文字
-    ├── PerspectiveTransform.h/cpp              # 透视变形
-    ├── ColorDetection.h/cpp                    # 颜色检测
-    ├── ContourDetection.h/cpp                  # 形状/轮廓检测
-    ├── FaceDetection.h/cpp                     # 人脸检测
-    ├── VirtualPainter.h/cpp                    # 虚拟画师项目
-    ├── DocumentScanner.h/cpp                   # 文档扫描仪项目
-    ├── LicensePlateDetector.h/cpp              # 车牌检测器项目
-    ├── ExampleManager.h                        # 示例管理器声明
-    └── ExampleManager.cpp                      # 示例管理器实现
+├── include/                                    # 头文件目录
+│   ├── OpenCVExample.h                        # 示例基类
+│   ├── OpenCVLearningApp.h                    # 应用类声明
+│   ├── ExampleManager.h                       # 示例管理器声明
+│   ├── ImageReading.h                         # 读取图像、视频和摄像头
+│   ├── BasicOperations.h                      # 基本功能
+│   ├── ResizeCrop.h                           # 调整大小和裁剪
+│   ├── DrawingShapes.h                        # 绘制形状和文字
+│   ├── PerspectiveTransform.h                 # 透视变形
+│   ├── ColorDetection.h                       # 颜色检测
+│   ├── ContourDetection.h                     # 形状/轮廓检测
+│   ├── FaceDetection.h                        # 人脸检测
+│   ├── VirtualPainter.h                       # 虚拟画师项目
+│   ├── DocumentScanner.h                      # 文档扫描仪项目
+│   └── LicensePlateDetector.h                 # 车牌检测器项目
+└── src/                                        # 源文件目录
+    ├── OpenCVLearningApp.cpp                  # 应用类实现
+    ├── ExampleManager.cpp                     # 示例管理器实现
+    ├── ImageReading.cpp                       # 读取图像、视频和摄像头
+    ├── BasicOperations.cpp                    # 基本功能
+    ├── ResizeCrop.cpp                         # 调整大小和裁剪
+    ├── DrawingShapes.cpp                      # 绘制形状和文字
+    ├── PerspectiveTransform.cpp               # 透视变形
+    ├── ColorDetection.cpp                     # 颜色检测
+    ├── ContourDetection.cpp                   # 形状/轮廓检测
+    ├── FaceDetection.cpp                      # 人脸检测
+    ├── VirtualPainter.cpp                     # 虚拟画师项目
+    ├── DocumentScanner.cpp                    # 文档扫描仪项目
+    └── LicensePlateDetector.cpp               # 车牌检测器项目
 ```
 
 拆分原则：
 
 - `main.cpp` 只作为程序入口。
-- `OpenCVLearningApp` 负责应用生命周期和菜单交互。
-- `examples/` 目录下每个章节和项目都是独立的类。
+- `include/` 目录存放所有头文件声明。
+- `src/` 目录存放所有源文件实现。
+- CMakeLists.txt 使用 `file(GLOB_RECURSE ...)` 自动收集 src 目录下的所有 .cpp 文件。
 - `ExampleManager` 统一管理所有示例的创建和调度。
 - 每个示例继承 `OpenCVExample` 基类，实现 `run()` 方法。
 
@@ -101,17 +111,17 @@ ninja
 ╔════════════════════════════════════════╗
 ║     OpenCV 图像识别学习项目 v2.0      ║
 ╠════════════════════════════════════════╣
-║  1. 第1章 - 读取图像、视频和摄像头    ║
-║  2. 第2章 - 基本功能                  ║
-║  3. 第3章 - 调整大小和裁剪            ║
-║  4. 第4章 - 绘制形状和文字            ║
-║  5. 第5章 - 透视变形                  ║
-║  6. 第6章 - 颜色检测                  ║
-║  7. 第7章 - 形状/轮廓检测             ║
-║  8. 第8章 - 人脸检测                  ║
-║  9. 项目1 - 虚拟画师                  ║
-║  a. 项目2 - 文档扫描仪                ║
-║  b. 项目3 - 车牌检测器                ║
+║  1. 读取图像、视频和摄像头             ║
+║  2. 基本功能（灰度、模糊、边缘检测）   ║
+║  3. 调整大小和裁剪                    ║
+║  4. 绘制形状和文字                    ║
+║  5. 透视变形                          ║
+║  6. 颜色检测                          ║
+║  7. 形状/轮廓检测                     ║
+║  8. 人脸检测                          ║
+║  9. 虚拟画师                          ║
+║  a. 文档扫描仪                        ║
+║  b. 车牌检测器                        ║
 ║  0. 退出                              ║
 ╚════════════════════════════════════════╝
 ```
@@ -120,7 +130,7 @@ ninja
 
 ## 各章节知识点
 
-### 第1章 - 读取图像、视频和摄像头
+### 读取图像、视频和摄像头
 
 | 知识点 | 说明 |
 |---|---|
@@ -149,7 +159,7 @@ ninja
 | `Rect()` | 定义矩形区域 |
 | 图像裁剪 | 使用 ROI (Region of Interest) |
 
-### 第4章 - 绘制形状和文字
+### 绘制形状和文字
 
 | 知识点 | 说明 |
 |---|---|
@@ -166,7 +176,7 @@ ninja
 | `warpPerspective()` | 应用透视变换 |
 | 四点映射 | 从源图像四角映射到目标四角 |
 
-### 第6章 - 颜色检测
+### 颜色检测
 
 | 知识点 | 说明 |
 |---|---|
@@ -174,7 +184,7 @@ ninja
 | `inRange()` | 创建颜色掩码 |
 | `bitwise_and()` | 应用掩码提取颜色区域 |
 
-### 第7章 - 形状/轮廓检测
+### 形状/轮廓检测
 
 | 知识点 | 说明 |
 |---|---|
@@ -184,7 +194,7 @@ ninja
 | `boundingRect()` | 获取边界矩形 |
 | 形状识别 | 根据边数判断三角形、矩形、圆形 |
 
-### 第8章 - 人脸检测
+### 人脸检测
 
 | 知识点 | 说明 |
 |---|---|
@@ -193,7 +203,7 @@ ninja
 | `detectMultiScale()` | 多尺度检测 |
 | 灰度转换 | 人脸检测需要灰度图像 |
 
-### 项目1 - 虚拟画师
+### 虚拟画师
 
 | 知识点 | 说明 |
 |---|---|
@@ -202,7 +212,7 @@ ninja
 | `Moments()` | 计算轮廓中心点 |
 | `addWeighted()` | 合成摄像头画面和画布 |
 
-### 项目2 - 文档扫描仪
+### 文档扫描仪
 
 | 知识点 | 说明 |
 |---|---|
@@ -210,7 +220,7 @@ ninja
 | 透视矫正 | 将倾斜文档变换为正面视角 |
 | 图像保存 | `imwrite()` 保存扫描结果 |
 
-### 项目3 - 车牌检测器
+### 车牌检测器
 
 | 知识点 | 说明 |
 |---|---|

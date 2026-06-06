@@ -1,5 +1,5 @@
-#ifndef DRAWINGSHAPES_H
-#define DRAWINGSHAPES_H
+#ifndef DRAWING_SHAPES_H
+#define DRAWING_SHAPES_H
 
 #include "OpenCVExample.h"
 

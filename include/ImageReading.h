@@ -1,5 +1,5 @@
-#ifndef IMAGEREADING_H
-#define IMAGEREADING_H
+#ifndef IMAGE_READING_H
+#define IMAGE_READING_H
 
 #include "OpenCVExample.h"
 

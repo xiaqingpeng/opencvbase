@@ -1,5 +1,5 @@
-#ifndef LICENSEPLATEDETECTOR_H
-#define LICENSEPLATEDETECTOR_H
+#ifndef LICENSE_PLATE_DETECTOR_H
+#define LICENSE_PLATE_DETECTOR_H
 
 #include "OpenCVExample.h"
 #include <opencv2/objdetect.hpp>

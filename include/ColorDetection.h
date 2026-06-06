@@ -1,5 +1,5 @@
-#ifndef COLORDETECTION_H
-#define COLORDETECTION_H
+#ifndef COLOR_DETECTION_H
+#define COLOR_DETECTION_H
 
 #include "OpenCVExample.h"
 

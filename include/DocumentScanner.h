@@ -1,5 +1,5 @@
-#ifndef DOCUMENTSCANNER_H
-#define DOCUMENTSCANNER_H
+#ifndef DOCUMENT_SCANNER_H
+#define DOCUMENT_SCANNER_H
 
 #include "OpenCVExample.h"
 

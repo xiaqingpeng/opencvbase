@@ -14,7 +14,7 @@ OpenCVLearningApp::~OpenCVLearningApp() {
     delete exampleManager_;
 }
 
-void OpenCVLearningApp::run() const {
+void OpenCVLearningApp::run() {
     while (true) {
         cout << "\033[2J\033[H";
         exampleManager_->showMenu();

@@ -1,5 +1,5 @@
-#ifndef VIRTUALPAINTER_H
-#define VIRTUALPAINTER_H
+#ifndef VIRTUAL_PAINTER_H
+#define VIRTUAL_PAINTER_H
 
 #include "OpenCVExample.h"
 

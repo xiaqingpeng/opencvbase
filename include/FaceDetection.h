@@ -1,5 +1,5 @@
-#ifndef FACEDETECTION_H
-#define FACEDETECTION_H
+#ifndef FACE_DETECTION_H
+#define FACE_DETECTION_H
 
 #include "OpenCVExample.h"
 #include <opencv2/objdetect.hpp>

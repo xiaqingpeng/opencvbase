@@ -1,5 +1,5 @@
-#ifndef BASICOPERATIONS_H
-#define BASICOPERATIONS_H
+#ifndef BASIC_OPERATIONS_H
+#define BASIC_OPERATIONS_H
 
 #include "OpenCVExample.h"
 
